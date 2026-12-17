@@ -1,10 +1,10 @@
 class Team:
-	def __init__(self, name):
-		self.name = name
-		self.members = []
+    def __init__(self, name):
+        self.name = name
+        self.members = []
 
-	def add(self, person):
-		self.members.append(person)
+    def add(self, person):
+        self.members.append(person)
 
 
 red = Team("Red")
